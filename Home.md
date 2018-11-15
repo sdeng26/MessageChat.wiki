@@ -9,4 +9,4 @@ Next, open another command prompt window in order to register as a client. You w
 Please consult the attached images for what the interface looks like. 
 
 
-(This code refers to https://medium.com/swlh/lets-write-a-chat-app-in-python-f6783a9ac170) 
+(Thanks to the following sources: http://code.activestate.com/recipes/578591-primitive-peer-to-peer-chat/, https://www.youtube.com/watch?v=D0SLpD7JvZI&frags=pl%2Cwn,  https://medium.com/swlh/lets-write-a-chat-app-in-python-f6783a9ac170) 
